@@ -2,7 +2,7 @@
 
 I'm an honors student at Mather High School (Class of '28) with a passion for technology, robotics, and hands-on problem-solving. 
 
-### 🚀 What I'm Up To
+###  What I'm Up To
 - 🤖 **Co-Founder & Robotics Leader** at Mather HS, building and organizing our competitive FIRST Robotics team.
 - 💻 **Digital Scholar** at the Discovery Partners Institute (DPI), diving deep into data, tech, and engineering concepts.
 - 🏃‍♂️ Balancing academics with being a track athlete and a student employee for Chicago Public Schools.
