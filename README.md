@@ -13,4 +13,4 @@ I'm an honors student at Mather High School (Class of '28) with a passion for te
 - **Core Skills:** Team leadership, agile project planning, and logical problem-solving
 
 ---
-*“Building the future, one line of code and one robot at a time.”*
+*“Building the future”*
