@@ -1,16 +1,22 @@
 # Hi there, I'm Justice! 👋
 
-I'm an honors student at Mather High School (Class of '28) with a passion for technology, robotics, and hands-on problem-solving. 
+I'm an honors student at Mather High School (Class of '28) interested in computer science, data science, and robotics.
 
-###  What I'm Up To
-- 🤖 **Co-Founder & Robotics Leader** at Mather HS, building and organizing our competitive FIRST Robotics team.
-- 💻 **Digital Scholar** at the Discovery Partners Institute (DPI), diving deep into data, tech, and engineering concepts.
-- 🏃‍♂️ Balancing academics with being a track athlete and a student employee for Chicago Public Schools.
+### What I'm Up To
+- 🤖 **Co-Founder & Team Lead** of Mather RoboRangers, FIRST Tech Challenge Team 37422
+- 📊 Completed the **Digital Scholars** data science cohort (Discovery Partners Institute) and UChicago's **Data4All** workshop
+- 🏃‍♂️ Balancing academics with track & field
 
-### 🛠️ Tech & Tools I'm Exploring
-- **Languages:** Python (and looking to learn more!)
-- **Tools:** GitHub, Google Workspace, MS Office
-- **Core Skills:** Team leadership, agile project planning, and logical problem-solving
+### 🚀 Projects
+- **[DataGuard](https://github.com/Scythe3D/Scythe3D-DataGuard):** CSV/XLSX profiling, validation rules, anomaly detection, and HTML reports
+- **[PipelineLab](https://github.com/Scythe3D/Scythe3D-PipelineLab):** Visual data pipeline builder with node graphs and transformations
+- **[QueryLab](https://github.com/Scythe3D/Scythe3D-QueryLab):** SQL playground with a SQLite explorer, saved queries, and exercises
+
+### 🛠️ Tech & Tools
+- **Languages:** Python, SQL, JavaScript/TypeScript
+- **Frameworks & Data:** React, FastAPI, SQLite, pandas, Jupyter
+- **Tools:** Git, GitHub, Godot
 
 ---
+
 *“Building the future”*
